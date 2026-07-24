@@ -1,4 +1,6 @@
 import { useState } from "react";
+import { Mail } from "lucide-react";
+import { contactEmail } from "../data";
 
 export default function Contact() {
   const [form, setForm] = useState({ name: "", email: "", message: "" });
@@ -21,6 +23,16 @@ export default function Contact() {
     <section id="contact" className="py-20">
       <div className="mx-auto w-[90%] max-w-6xl">
         <h2 className="mb-8 text-3xl font-bold text-white">Contact Me</h2>
+        <p className="mb-6 text-center text-white/90">
+          Or reach me directly at{" "}
+          <a
+            href={`mailto:${contactEmail}`}
+            className="inline-flex items-center gap-1.5 font-semibold text-accent hover:underline"
+          >
+            <Mail size={16} />
+            {contactEmail}
+          </a>
+        </p>
         <form
           onSubmit={handleSubmit}
           className="mx-auto flex max-w-xl flex-col gap-4 rounded-xl bg-black/50 p-8 md:p-10"

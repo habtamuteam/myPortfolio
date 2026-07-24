@@ -60,3 +60,5 @@ export const socialLinks = [
 ];
 
 export const cvFile = "/assets/docs/Habtamu_Teamr_CV.pdf";
+
+export const contactEmail = "habtamu.teamr@wldu.edu.et";
