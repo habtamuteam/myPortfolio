@@ -6,7 +6,10 @@ import {
   FaJava,
   FaPython,
   FaGitAlt,
+  FaNodeJs,
+  FaDatabase,
 } from "react-icons/fa";
+import { SiNextdotjs } from "react-icons/si";
 import { skills } from "../data";
 
 const iconMap = {
@@ -17,6 +20,9 @@ const iconMap = {
   java: FaJava,
   python: FaPython,
   git: FaGitAlt,
+  nextjs: SiNextdotjs,
+  node: FaNodeJs,
+  sql: FaDatabase,
 };
 
 export default function Skills() {
@@ -24,7 +30,7 @@ export default function Skills() {
     <section id="skills" className="py-20">
       <div className="mx-auto w-[90%] max-w-6xl">
         <h2 className="mb-8 text-3xl font-bold text-white">Skills</h2>
-        <div className="grid grid-cols-2 gap-5 text-center sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-7">
+        <div className="grid grid-cols-2 gap-5 text-center sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5">
           {skills.map((skill) => {
             const Icon = iconMap[skill.icon];
             return (

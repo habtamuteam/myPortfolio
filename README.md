@@ -152,7 +152,7 @@ The project applies Object-Oriented Programming and database-management concepts
 
 **Industrial Park Development Corporation (IPDC) — Ethiopia**
 
-Worked on a web-based Property Exit Management System.
+Worked on a web-based Property Exit Management System. Internship grade: **A**.
 
 My experience included:
 

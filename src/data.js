@@ -21,7 +21,7 @@ export const projects = [
     title: "DevSecOps Documentation",
     image: "/assets/images/project-3.jpg",
     description:
-      "Comprehensive documentation for implementing DevSecOps practices within an organization, covering key concepts, methodologies, and tools that integrate security into the DevOps pipeline.",
+      "Group project: documentation for implementing DevSecOps practices within an organization, covering key concepts, methodologies, and tools that integrate security into the DevOps pipeline.",
     link: "https://github.com/abenezerTariku/software-tools-and-practice-project-group-4",
   },
   {
@@ -37,7 +37,7 @@ export const projects = [
     title: "Woldia University Property Management System",
     image: "/assets/images/project-5-dashboard.jpg",
     description:
-      "My final year project at Woldia University: a full property management system with an admin dashboard covering user management, roles & permissions, analytics, and audit trails.",
+      "A final-year group project at Woldia University: a full property management system with an admin dashboard covering user management, roles & permissions, analytics, and audit trails.",
     link: "https://github.com/yaredKassa1/Property-Management-System",
   },
 ];
@@ -47,6 +47,9 @@ export const skills = [
   { name: "CSS", icon: "css3" },
   { name: "JavaScript", icon: "js" },
   { name: "React", icon: "react" },
+  { name: "Next.js", icon: "nextjs" },
+  { name: "Node.js", icon: "node" },
+  { name: "SQL", icon: "sql" },
   { name: "Java", icon: "java" },
   { name: "Python", icon: "python" },
   { name: "Git", icon: "git" },
