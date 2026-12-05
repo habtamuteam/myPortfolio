@@ -37,7 +37,7 @@ export const projects = [
     title: "Woldia University Property Management System",
     image: "/assets/images/project-5-dashboard.jpg",
     description:
-      "My final year project at Woldia University: a full property management system with an admin dashboard covering user management, roles & permissions, analytics, and audit trails.",
+      "A final-year group project at Woldia University: a full property management system with an admin dashboard covering user management, roles & permissions, analytics, and audit trails.",
     link: "https://github.com/yaredKassa1/Property-Management-System",
   },
 ];
