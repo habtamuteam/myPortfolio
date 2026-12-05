@@ -21,7 +21,7 @@ export const projects = [
     title: "DevSecOps Documentation",
     image: "/assets/images/project-3.jpg",
     description:
-      "Comprehensive documentation for implementing DevSecOps practices within an organization, covering key concepts, methodologies, and tools that integrate security into the DevOps pipeline.",
+      "Group project: documentation for implementing DevSecOps practices within an organization, covering key concepts, methodologies, and tools that integrate security into the DevOps pipeline.",
     link: "https://github.com/abenezerTariku/software-tools-and-practice-project-group-4",
   },
   {
@@ -47,6 +47,9 @@ export const skills = [
   { name: "CSS", icon: "css3" },
   { name: "JavaScript", icon: "js" },
   { name: "React", icon: "react" },
+  { name: "Next.js", icon: "nextjs" },
+  { name: "Node.js", icon: "node" },
+  { name: "SQL", icon: "sql" },
   { name: "Java", icon: "java" },
   { name: "Python", icon: "python" },
   { name: "Git", icon: "git" },
